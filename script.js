@@ -41,10 +41,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ===== TYPING EFFECT =====
   const phrases = [
-    'Desarrollador Frontend',
-    'Diseñador UI/UX',
-    'Creador de Experiencias Web',
-    'Apasionado por la Tecnología'
+    'Software Engineer SSr',
+    'Java | TypeScript | AWS',
+    'Cloud-Native & Serverless',
+    'Backend Developer @ Mercado Libre'
   ];
   let phraseIndex = 0;
   let charIndex = 0;
@@ -157,9 +157,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const email = document.getElementById('email').value;
     const message = document.getElementById('message').value;
 
-    const mailtoLink = `mailto:tu@email.com?subject=Contacto de ${encodeURIComponent(name)}&body=${encodeURIComponent(`De: ${name}\nEmail: ${email}\n\n${message}`)}`;
+    const mailtoLink = `mailto:fireswork06@gmail.com?subject=Contacto de ${encodeURIComponent(name)}&body=${encodeURIComponent(`De: ${name}\nEmail: ${email}\n\n${message}`)}`;
     window.location.href = mailtoLink;
-
     contactForm.reset();
   });
 });
