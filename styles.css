@@ -538,11 +538,11 @@ button {
   width: 100%;
   min-height: 492px;
   transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
   transition: transform 0.65s cubic-bezier(0.2, 0.8, 0.2, 1);
   cursor: pointer;
   outline: none;
   border-radius: 22px;
-  will-change: transform;
 }
 
 .dev-pass:focus-visible {
@@ -572,12 +572,27 @@ button {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  transform: rotateY(0deg) translateZ(1px);
+  visibility: visible;
+  pointer-events: auto;
 }
 
 .pass-back {
-  transform: rotateY(180deg);
+  transform: rotateY(180deg) translateZ(1px);
   display: flex;
   flex-direction: column;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.dev-pass.is-showing-back .pass-front {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.dev-pass.is-showing-back .pass-back {
+  visibility: visible;
+  pointer-events: auto;
 }
 
 /* Specular glare & metallic rainbow shimmer driven by pointer --mx / --my */
@@ -603,14 +618,13 @@ button {
   background: linear-gradient(
     118deg,
     transparent 24%,
-    rgba(16, 185, 129, 0.07) 42%,
-    rgba(255, 255, 255, 0.08) 50%,
-    rgba(161, 161, 170, 0.05) 58%,
+    rgba(16, 185, 129, 0.06) 42%,
+    rgba(255, 255, 255, 0.065) 50%,
+    rgba(161, 161, 170, 0.04) 58%,
     transparent 76%
   );
   background-size: 220% 220%;
   background-position: var(--sheen-x, 50%) var(--sheen-y, 50%);
-  mix-blend-mode: screen;
   z-index: 2;
 }
 

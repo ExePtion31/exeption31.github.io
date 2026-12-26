@@ -308,6 +308,9 @@
     function applyTransform() {
       const totalRy = currentFlip + currentRy;
       card.style.transform = `rotateX(${currentRx.toFixed(2)}deg) rotateY(${totalRy.toFixed(2)}deg)`;
+      const normalized = ((totalRy % 360) + 360) % 360;
+      const showingBack = normalized > 90 && normalized < 270;
+      card.classList.toggle('is-showing-back', showingBack);
     }
 
     function tick() {
@@ -373,6 +376,7 @@
       card.setAttribute('aria-pressed', String(isFlipped));
       if (prefersReduced) {
         card.style.transform = `rotateY(${targetFlip}deg)`;
+        card.classList.toggle('is-showing-back', isFlipped);
       }
     }
 
