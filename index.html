@@ -4,437 +4,711 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Giovanni Baquero Vargas | Software Engineer</title>
-  <link rel="stylesheet" href="styles.css">
+  <title>Giovanni Baquero Vargas — Software Engineer SSr</title>
+  <meta name="description"
+    content="Giovanni Baquero Vargas — Software Engineer SSr en Mercado Libre. +5 años creando backends escalables, plataformas cloud-native y arquitecturas serverless en AWS con Java y TypeScript.">
+  <meta name="author" content="Giovanni Baquero Vargas">
+  <meta property="og:title" content="Giovanni Baquero Vargas — Software Engineer SSr">
+  <meta property="og:description"
+    content="Software Engineer SSr en Mercado Libre. Java, TypeScript, AWS, Docker, Terraform y Seguridad Informática.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://exeption31.github.io/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-  <!-- NAV -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="nav-logo">&lt;GBV /&gt;</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Menú">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-menu" id="navMenu">
-        <li><a href="#hero" class="nav-link">Inicio</a></li>
-        <li><a href="#about" class="nav-link">Sobre mí</a></li>
-        <li><a href="#experience" class="nav-link">Experiencia</a></li>
-        <li><a href="#skills" class="nav-link">Tech Stack</a></li>
-        <li><a href="#projects" class="nav-link">Proyectos</a></li>
-        <li><a href="#education" class="nav-link">Educación</a></li>
-        <li><a href="#contact" class="nav-link">Contacto</a></li>
-      </ul>
-    </div>
-  </nav>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="hero-particles" id="particles"></div>
-    <div class="hero-content">
-      <p class="hero-greeting">Hola, soy</p>
-      <h1 class="hero-name">Giovanni Baquero Vargas</h1>
-      <h2 class="hero-title">
-        <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
-      </h2>
-      <p class="hero-description">
-        Software Engineer SSr en Mercado Libre. Especializado en Java, TypeScript, AWS y arquitecturas cloud-native.
-      </p>
-      <div class="hero-cta">
-        <a href="#experience" class="btn btn-primary">Ver Experiencia</a>
-        <a href="#contact" class="btn btn-outline">Contáctame</a>
-      </div>
-      <div class="hero-socials">
-        <a href="https://github.com/ExePtion31" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/giovannibv/" target="_blank" aria-label="LinkedIn"><i
-            class="fab fa-linkedin-in"></i></a>
-        <a href="mailto:fireswork06@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-      </div>
-    </div>
-    <div class="scroll-indicator">
-      <div class="mouse">
-        <div class="wheel"></div>
-      </div>
-      <p>Scroll</p>
-    </div>
-  </section>
+  <!-- SUBTLE AMBIENT GRID BACKDROP -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-glow"></div>
+    <div class="ambient-grid"></div>
+  </div>
 
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="container">
-      <h2 class="section-title">Sobre mí</h2>
-      <div class="about-grid">
-        <div class="about-image">
-          <div class="about-image-wrapper">
-            <div class="about-avatar">
-              <i class="fas fa-user"></i>
-            </div>
+  <!-- NAVIGATION -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Giovanni Baquero — Inicio">
+        <span class="brand-badge">GB<span class="brand-dot" aria-hidden="true"></span></span>
+        <span class="brand-meta">
+          <strong>Giovanni Baquero</strong>
+          <span class="mono" id="bogotaClock">Bogotá · --:--</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#highlights" class="nav-link" data-i18n="nav.about">Perfil</a>
+        <a href="#experience" class="nav-link" data-i18n="nav.experience">Experiencia</a>
+        <a href="#stack" class="nav-link" data-i18n="nav.stack">Stack</a>
+        <a href="#education" class="nav-link" data-i18n="nav.education">Formación</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="pill-btn mono" id="langToggle" type="button" aria-label="Cambiar idioma">
+          <span class="lang-current">ES</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-alt">EN</span>
+        </button>
+
+        <button class="pill-btn pill-btn-accent mono" id="navPrintBtn" type="button">
+          <span data-i18n="actions.cvShort">CV</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m0 0-4-4m4 4 4-4M5 20h14"></path>
+          </svg>
+        </button>
+
+        <button class="hamburger" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu-nav" aria-label="Navegación móvil">
+      <a href="#highlights" class="mobile-link" data-i18n="nav.about">Perfil</a>
+      <a href="#experience" class="mobile-link" data-i18n="nav.experience">Experiencia</a>
+      <a href="#stack" class="mobile-link" data-i18n="nav.stack">Stack</a>
+      <a href="#education" class="mobile-link" data-i18n="nav.education">Formación</a>
+      <a href="#contact" class="mobile-link" data-i18n="nav.contact">Contacto</a>
+      <button class="btn btn-primary btn-full" id="mobilePrintBtn" type="button" data-i18n="actions.exportCv">Descargar CV (PDF)</button>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- HERO + INTERACTIVE 3D DEV PASS -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">Software Engineer SSr en Mercado Libre</span>
           </div>
-        </div>
-        <div class="about-text">
-          <p>
-            Soy Giovanni Baquero Vargas, un apasionado ingeniero de software. Me considero autodidacta
-            y disfruto enormemente aprender cosas nuevas. Mi interés por la tecnología y la programación
-            me ha llevado a desarrollar habilidades sólidas en el ámbito del software, siempre buscando
-            mejorar y expandir mis conocimientos.
+
+          <h1 class="hero-title" data-i18n-html="hero.title">
+            Construyo backends que escalan y <span>plataformas cloud-native.</span>
+          </h1>
+
+          <p class="hero-desc" data-i18n="hero.desc">
+            Soy Giovanni Baquero, ingeniero de software en Bogotá con más de 5 años creando sistemas en producción. Hoy evoluciono plataformas de despliegue en Mercado Libre, tras cuatro años diseñando arquitecturas serverless en AWS para Banco de Occidente.
           </p>
-          <p>
-            Me motiva enfrentar desafíos y encontrar soluciones innovadoras, lo que me permite crecer
-            tanto profesional como personalmente. Actualmente trabajo como Software Engineer SSr en
-            Mercado Libre, construyendo plataformas cloud-native a gran escala.
-          </p>
-          <div class="about-stats">
-            <div class="stat">
-              <span class="stat-number" data-target="4">0</span>+
-              <span class="stat-label">Años de exp.</span>
-            </div>
-            <div class="stat">
-              <span class="stat-number" data-target="36">0</span>+
-              <span class="stat-label">Repositorios</span>
-            </div>
-            <div class="stat">
-              <span class="stat-number" data-target="5">0</span>+
-              <span class="stat-label">Certificaciones</span>
+
+          <div class="hero-cta">
+            <a href="#experience" class="btn btn-primary">
+              <span data-i18n="hero.ctaExp">Ver experiencia</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14m-7-7 7 7-7 7"></path>
+              </svg>
+            </a>
+
+            <button class="btn btn-secondary copy-email-btn" type="button" data-copy="giovancito113@gmail.com">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+              </svg>
+              <span data-i18n="hero.copyEmail">Copiar email</span>
+            </button>
+
+            <div class="hero-social-row">
+              <a href="https://github.com/ExePtion31" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/giovannibv/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="LinkedIn">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+                </svg>
+              </a>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- EXPERIENCE -->
-  <section class="section section-alt" id="experience">
-    <div class="container">
-      <h2 class="section-title">Experiencia</h2>
-      <div class="timeline">
-        <div class="timeline-item" data-aos>
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3>Software Engineer SSr</h3>
-                <span class="timeline-company">Mercado Libre</span>
+        <!-- SIGNATURE ELEMENT: 3D INTERACTIVE DEV PASS -->
+        <div class="pass-stage">
+          <div class="pass-lanyard" aria-hidden="true">
+            <span class="lanyard-strap"></span>
+            <span class="lanyard-clip"></span>
+          </div>
+
+          <div class="dev-pass-scene" id="devPassScene">
+            <div class="dev-pass" id="devPass" role="button" tabindex="0" aria-pressed="false" aria-label="Credencial interactiva de Giovanni Baquero. Haz clic para girar.">
+              <!-- FRONT FACE -->
+              <div class="pass-face pass-front">
+                <div class="pass-glare" aria-hidden="true"></div>
+                <div class="pass-sheen" aria-hidden="true"></div>
+
+                <div class="pass-slot" aria-hidden="true"></div>
+
+                <div class="pass-header mono">
+                  <span class="pass-tag">DEV PASS // 2026</span>
+                  <span class="pass-live">
+                    <i aria-hidden="true"></i>
+                    MELI · ACTIVE
+                  </span>
+                </div>
+
+                <div class="pass-identity">
+                  <div class="pass-monogram" aria-hidden="true">
+                    <span>GB</span>
+                    <svg class="monogram-ring" viewBox="0 0 80 80">
+                      <circle cx="40" cy="40" r="36" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 5"></circle>
+                    </svg>
+                  </div>
+                  <div class="pass-name-block">
+                    <h2>Giovanni Baquero</h2>
+                    <p class="pass-role" data-i18n="pass.role">Software Engineer SSr</p>
+                    <span class="pass-company mono">Mercado Libre · ex-Banco de Occidente</span>
+                  </div>
+                </div>
+
+                <div class="pass-chips mono">
+                  <span>Java</span>
+                  <span>TypeScript</span>
+                  <span>AWS</span>
+                  <span>Docker</span>
+                  <span>Terraform</span>
+                </div>
+
+                <div class="pass-stats">
+                  <div>
+                    <span class="mono p-label" data-i18n="pass.expLabel">EXPERIENCIA</span>
+                    <strong data-i18n="pass.expVal">5+ años</strong>
+                  </div>
+                  <div>
+                    <span class="mono p-label" data-i18n="pass.specLabel">POSGRADOS</span>
+                    <strong data-i18n="pass.specVal">Seguridad & PM</strong>
+                  </div>
+                  <div>
+                    <span class="mono p-label" data-i18n="pass.locLabel">BASE</span>
+                    <strong>Bogotá, CO</strong>
+                  </div>
+                </div>
+
+                <div class="pass-footer mono">
+                  <span class="pass-id">ID · EXEPTION-31</span>
+                  <span class="pass-flip-hint">
+                    <span data-i18n="pass.flipFront">Girar credencial</span>
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                      <path d="M3 3v5h5"></path>
+                      <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"></path>
+                      <path d="M16 16h5v5"></path>
+                    </svg>
+                  </span>
+                </div>
               </div>
-              <span class="timeline-date">Nov 2025 - Presente</span>
-            </div>
-            <p>
-              Backend Developer enfocado en el desarrollo y evolución de plataformas de despliegue
-              cloud-native a gran escala. Mantenimiento, optimización y extensión de una plataforma de
-              deploys, asegurando alta disponibilidad, escalabilidad y confiabilidad de los servicios.
-            </p>
-            <div class="timeline-tags">
-              <span>Java</span><span>TypeScript</span><span>React</span><span>Docker</span><span>Arquitectura
-                Distribuida</span>
-            </div>
-          </div>
-        </div>
-        <div class="timeline-item" data-aos>
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3>Desarrollador Backend</h3>
-                <span class="timeline-company">Banco de Occidente</span>
+
+              <!-- BACK FACE -->
+              <div class="pass-face pass-back">
+                <div class="pass-glare" aria-hidden="true"></div>
+                <div class="pass-magstripe" aria-hidden="true"></div>
+
+                <div class="pass-back-body">
+                  <div class="pass-header mono">
+                    <span class="pass-tag" data-i18n="pass.directTag">CONTACTO RÁPIDO</span>
+                    <span class="pass-id">UTC-5</span>
+                  </div>
+
+                  <div class="pass-contact-list">
+                    <div class="pass-contact-row">
+                      <span class="mono p-label">EMAIL</span>
+                      <div class="pass-contact-val">
+                        <a href="mailto:giovancito113@gmail.com" class="pass-stop-flip">giovancito113@gmail.com</a>
+                        <button type="button" class="mini-copy mono copy-email-btn pass-stop-flip" data-copy="giovancito113@gmail.com" data-i18n="actions.copy">Copiar</button>
+                      </div>
+                    </div>
+
+                    <div class="pass-contact-row">
+                      <span class="mono p-label" data-i18n="pass.phoneLabel">MÓVIL</span>
+                      <a href="tel:+573115132734" class="pass-stop-flip">+57 311 513 2734</a>
+                    </div>
+
+                    <div class="pass-contact-row">
+                      <span class="mono p-label" data-i18n="pass.profilesLabel">PERFILES</span>
+                      <div class="pass-back-links">
+                        <a href="https://github.com/ExePtion31" target="_blank" rel="noopener noreferrer" class="pass-stop-flip mono">GitHub ↗</a>
+                        <a href="https://www.linkedin.com/in/giovannibv/" target="_blank" rel="noopener noreferrer" class="pass-stop-flip mono">LinkedIn ↗</a>
+                        <button type="button" class="pass-stop-flip pass-link-btn mono" id="passPrintBtn">CV PDF ↓</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="pass-credential-strip">
+                    <span class="mono p-label" data-i18n="pass.verifiedLabel">CREDENCIALES ACADÉMICAS</span>
+                    <p data-i18n="pass.verifiedText">Ing. de Software · Esp. Seguridad Informática · Esp. Gestión de Proyectos IT</p>
+                  </div>
+
+                  <div class="pass-barcode-row">
+                    <svg class="pass-barcode" viewBox="0 0 180 26" aria-hidden="true">
+                      <rect x="0" y="0" width="3" height="26"/><rect x="5" y="0" width="1.5" height="26"/><rect x="9" y="0" width="4" height="26"/>
+                      <rect x="16" y="0" width="2" height="26"/><rect x="21" y="0" width="1" height="26"/><rect x="25" y="0" width="3.5" height="26"/>
+                      <rect x="31" y="0" width="2" height="26"/><rect x="36" y="0" width="4.5" height="26"/><rect x="43" y="0" width="1.5" height="26"/>
+                      <rect x="47" y="0" width="3" height="26"/><rect x="53" y="0" width="1.5" height="26"/><rect x="57" y="0" width="4" height="26"/>
+                      <rect x="64" y="0" width="2" height="26"/><rect x="69" y="0" width="3" height="26"/><rect x="75" y="0" width="1.5" height="26"/>
+                      <rect x="79" y="0" width="4" height="26"/><rect x="86" y="0" width="2" height="26"/><rect x="91" y="0" width="1.5" height="26"/>
+                      <rect x="96" y="0" width="3.5" height="26"/><rect x="103" y="0" width="2" height="26"/><rect x="108" y="0" width="4" height="26"/>
+                      <rect x="115" y="0" width="1.5" height="26"/><rect x="119" y="0" width="3" height="26"/><rect x="125" y="0" width="2" height="26"/>
+                      <rect x="130" y="0" width="4.5" height="26"/><rect x="138" y="0" width="1.5" height="26"/><rect x="142" y="0" width="3" height="26"/>
+                      <rect x="148" y="0" width="2" height="26"/><rect x="153" y="0" width="3.5" height="26"/><rect x="160" y="0" width="1.5" height="26"/>
+                      <rect x="165" y="0" width="4" height="26"/><rect x="172" y="0" width="2" height="26"/><rect x="177" y="0" width="3" height="26"/>
+                    </svg>
+                    <span class="pass-flip-hint mono" data-i18n="pass.flipBack">Volver ↺</span>
+                  </div>
+                </div>
               </div>
-              <span class="timeline-date">Oct 2022 - Oct 2025 · 3 años</span>
-            </div>
-            <p>
-              Diseño e implementación de soluciones escalables con arquitectura limpia, patrones de diseño
-              y Clean Code. Desarrollo de soluciones serverless en AWS con Lambda, API Gateway, Step Functions,
-              S3, DynamoDB. Pipelines CI/CD con Jenkins.
-            </p>
-            <div class="timeline-tags">
-              <span>Java</span><span>TypeScript</span><span>AWS</span><span>Terraform</span><span>Serverless</span><span>JUnit</span>
             </div>
           </div>
+
+          <p class="pass-caption mono" data-i18n="pass.hint">Mueve el cursor o haz clic en la credencial</p>
         </div>
-        <div class="timeline-item" data-aos>
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3>Desarrollador Supernumerario</h3>
-                <span class="timeline-company">Banco de Occidente</span>
+      </div>
+    </section>
+
+    <!-- BENTO HIGHLIGHTS -->
+    <section class="section section-compact" id="highlights">
+      <div class="container">
+        <div class="bento-grid">
+          <article class="bento-card spotlight-card reveal">
+            <span class="bento-kicker mono" data-i18n="bento.k1">01 · IMPACTO</span>
+            <h3 data-i18n="bento.b1Title">5+ años en producción real</h3>
+            <p data-i18n="bento.b1Desc">Progresión constante desde semillero en banca hasta Software Engineer SSr en Mercado Libre, construyendo servicios críticos de alta disponibilidad.</p>
+          </article>
+
+          <article class="bento-card spotlight-card reveal">
+            <span class="bento-kicker mono">02 · CLOUD & BACKEND</span>
+            <h3 data-i18n="bento.b2Title">Cloud-Native & AWS Serverless</h3>
+            <p data-i18n="bento.b2Desc">Java, TypeScript, Docker, balanceo de carga y ecosistema serverless AWS (Lambda, API Gateway, Step Functions, DynamoDB, Terraform).</p>
+          </article>
+
+          <article class="bento-card spotlight-card reveal">
+            <span class="bento-kicker mono" data-i18n="bento.k3">03 · DIFERENCIAL</span>
+            <h3 data-i18n="bento.b3Title">Seguridad & Visión de Proyecto</h3>
+            <p data-i18n="bento.b3Desc">Ingeniería de Software respaldada por dos especializaciones: Seguridad Informática y Gestión de Proyectos IT.</p>
+          </article>
+
+          <article class="bento-card spotlight-card reveal">
+            <span class="bento-kicker mono" data-i18n="bento.k4">04 · CALIDAD</span>
+            <h3 data-i18n="bento.b4Title">Clean Code & Entrega Continua</h3>
+            <p data-i18n="bento.b4Desc">Arquitectura Limpia, observabilidad, pruebas unitarias con JUnit y Jasmine, y pipelines automatizados en Jenkins y CircleCI.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE WITH CLEAN STACK FILTER -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow mono" data-i18n="exp.eyebrow">EXPERIENCIA PROFESIONAL</span>
+            <h2 class="section-title" data-i18n="exp.title">Dónde he construido y escalado</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filtrar experiencia por tecnología">
+            <button class="filter-chip is-active" data-filter="all" type="button" data-i18n="exp.filterAll">Todo</button>
+            <button class="filter-chip" data-filter="java" type="button">Java</button>
+            <button class="filter-chip" data-filter="typescript" type="button">TypeScript</button>
+            <button class="filter-chip" data-filter="aws" type="button">AWS</button>
+            <button class="filter-chip" data-filter="docker" type="button">Docker</button>
+            <button class="filter-chip" data-filter="terraform" type="button">Terraform</button>
+            <button class="filter-chip" data-filter="react" type="button">React</button>
+          </div>
+        </div>
+
+        <div class="exp-stack" id="expStack">
+          <!-- MERCADO LIBRE -->
+          <article class="exp-card spotlight-card reveal" data-tech="java typescript docker react distributed">
+            <div class="exp-top">
+              <div class="exp-brand-row">
+                <span class="company-badge badge-meli mono">ML</span>
+                <div>
+                  <h3>Mercado Libre</h3>
+                  <p class="exp-role">Software Engineer SSr · <span data-i18n="exp.bogota">Bogotá, Colombia</span></p>
+                </div>
               </div>
-              <span class="timeline-date">Feb 2022 - Oct 2022 · 9 meses</span>
-            </div>
-            <p>
-              Apoyo al equipo de tarjetas de crédito en desarrollo backend. Arquitecturas serverless con
-              AWS Lambda, API Gateway e IAM. Infraestructura como código con Terraform y Serverless Framework.
-              CI/CD con Jenkins y CircleCI.
-            </p>
-            <div class="timeline-tags">
-              <span>Java</span><span>AWS Lambda</span><span>Terraform</span><span>Jenkins</span><span>CircleCI</span>
-            </div>
-          </div>
-        </div>
-        <div class="timeline-item" data-aos>
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3>Desarrollador Semillero</h3>
-                <span class="timeline-company">Banco de Occidente</span>
+              <div class="exp-date mono">
+                <span class="live-tag" data-i18n="exp.current">Actual</span>
+                <span data-i18n="exp.meliPeriod">Nov 2025 — Presente</span>
               </div>
-              <span class="timeline-date">Oct 2021 - Feb 2022 · 5 meses</span>
             </div>
-            <p>
-              Desarrollo e implementación de soluciones con AWS, Terraform y Angular. Participación en
-              flujos de CI/CD con Jenkins y trabajo bajo metodología ágil SCRUM.
+
+            <p class="exp-summary" data-i18n="exp.meliSummary">
+              Backend Developer enfocado en el desarrollo, optimización y evolución de plataformas de despliegue cloud-native a gran escala, asegurando alta disponibilidad, escalabilidad y confiabilidad operativa.
             </p>
-            <div class="timeline-tags">
-              <span>JavaScript</span><span>TypeScript</span><span>Angular</span><span>AWS</span><span>Terraform</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- SKILLS -->
-  <section class="section" id="skills">
-    <div class="container">
-      <h2 class="section-title">Tech Stack</h2>
-      <div class="skills-categories">
-        <div class="skill-category" data-aos>
-          <h3 class="category-title"><i class="fas fa-code"></i> Lenguajes</h3>
-          <div class="skills-pills">
-            <span class="skill-pill">Java</span>
-            <span class="skill-pill">TypeScript</span>
-            <span class="skill-pill">JavaScript</span>
-            <span class="skill-pill">SQL</span>
-          </div>
-        </div>
-        <div class="skill-category" data-aos>
-          <h3 class="category-title"><i class="fab fa-aws"></i> Cloud & Infra</h3>
-          <div class="skills-pills">
-            <span class="skill-pill">AWS Lambda</span>
-            <span class="skill-pill">API Gateway</span>
-            <span class="skill-pill">Step Functions</span>
-            <span class="skill-pill">S3</span>
-            <span class="skill-pill">DynamoDB</span>
-            <span class="skill-pill">IAM</span>
-            <span class="skill-pill">Docker</span>
-            <span class="skill-pill">Terraform</span>
-            <span class="skill-pill">Serverless Framework</span>
-          </div>
-        </div>
-        <div class="skill-category" data-aos>
-          <h3 class="category-title"><i class="fas fa-layer-group"></i> Frameworks & Libs</h3>
-          <div class="skills-pills">
-            <span class="skill-pill">React.js</span>
-            <span class="skill-pill">React Native</span>
-            <span class="skill-pill">Angular</span>
-            <span class="skill-pill">Node.js</span>
-            <span class="skill-pill">Socket.IO</span>
-            <span class="skill-pill">Gradle</span>
-          </div>
-        </div>
-        <div class="skill-category" data-aos>
-          <h3 class="category-title"><i class="fas fa-tools"></i> Herramientas & Metodologías</h3>
-          <div class="skills-pills">
-            <span class="skill-pill">Git / GitHub</span>
-            <span class="skill-pill">Jenkins</span>
-            <span class="skill-pill">CircleCI</span>
-            <span class="skill-pill">JUnit</span>
-            <span class="skill-pill">Jasmine</span>
-            <span class="skill-pill">SCRUM</span>
-            <span class="skill-pill">Clean Architecture</span>
-            <span class="skill-pill">CI/CD</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+            <ul class="exp-bullets">
+              <li data-i18n="exp.meliB1">Diseño y construcción de soluciones backend distribuidas integradas con balanceo de carga y entornos de orquestación de contenedores.</li>
+              <li data-i18n="exp.meliB2">Desarrollo principal en Java y TypeScript, junto con contribuciones en componentes frontend específicos en React.</li>
+              <li data-i18n="exp.meliB3">Entornos locales y pruebas consistentes con producción usando Docker, aplicando Arquitectura Limpia, observabilidad y automatización.</li>
+            </ul>
 
-  <!-- PROJECTS -->
-  <section class="section section-alt" id="projects">
-    <div class="container">
-      <h2 class="section-title">Proyectos</h2>
-      <div class="projects-grid">
-        <article class="project-card" data-aos>
-          <div class="project-image">
-            <div class="project-placeholder"><i class="fas fa-laptop-code"></i></div>
-            <div class="project-overlay">
-              <a href="https://github.com/ExePtion31/ProyectoFinal" class="project-link" target="_blank"><i
-                  class="fab fa-github"></i></a>
+            <div class="tag-row mono">
+              <span data-tag="java">Java</span>
+              <span data-tag="typescript">TypeScript</span>
+              <span data-tag="react">React</span>
+              <span data-tag="docker">Docker</span>
+              <span>Cloud-Native</span>
+              <span>Load Balancing</span>
+              <span>Container Orchestration</span>
+              <span>Observability</span>
             </div>
-          </div>
-          <div class="project-info">
-            <h3>Proyecto Final</h3>
-            <p>Proyecto principal desarrollado con TypeScript. Aplicación completa que demuestra arquitectura y buenas
-              prácticas.</p>
-            <div class="project-tags">
-              <span>TypeScript</span>
-            </div>
-          </div>
-        </article>
-        <article class="project-card" data-aos>
-          <div class="project-image">
-            <div class="project-placeholder"><i class="fas fa-plug"></i></div>
-            <div class="project-overlay">
-              <a href="https://github.com/ExePtion31/Websockets" class="project-link" target="_blank"><i
-                  class="fab fa-github"></i></a>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Websockets</h3>
-            <p>Implementación de comunicación en tiempo real utilizando WebSockets, Socket.IO y TypeScript.</p>
-            <div class="project-tags">
-              <span>TypeScript</span><span>Socket.IO</span><span>Node.js</span>
-            </div>
-          </div>
-        </article>
-        <article class="project-card" data-aos>
-          <div class="project-image">
-            <div class="project-placeholder"><i class="fas fa-cubes"></i></div>
-            <div class="project-overlay">
-              <a href="https://github.com/ExePtion31/POO" class="project-link" target="_blank"><i
-                  class="fab fa-github"></i></a>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>POO - Programación Orientada a Objetos</h3>
-            <p>Colección de ejercicios y patrones de programación orientada a objetos en Java.</p>
-            <div class="project-tags">
-              <span>Java</span><span>OOP</span>
-            </div>
-          </div>
-        </article>
-      </div>
-      <div class="projects-cta">
-        <a href="https://github.com/ExePtion31?tab=repositories" target="_blank" class="btn btn-outline">
-          Ver los 36+ repositorios en GitHub <i class="fas fa-arrow-right"></i>
-        </a>
-      </div>
-    </div>
-  </section>
+          </article>
 
-  <!-- EDUCATION -->
-  <section class="section" id="education">
-    <div class="container">
-      <h2 class="section-title">Educación & Certificaciones</h2>
-      <div class="education-grid">
-        <div class="education-column">
-          <h3 class="education-subtitle"><i class="fas fa-graduation-cap"></i> Formación Académica</h3>
-          <div class="education-card" data-aos>
-            <span class="education-date">2023</span>
-            <h4>Especialista en Gestión de Proyectos IT</h4>
-            <p>UNINPAHU</p>
-          </div>
-          <div class="education-card" data-aos>
-            <span class="education-date">2022 - 2023</span>
-            <h4>Especialista en Seguridad Informática</h4>
-            <p>UNINPAHU</p>
-          </div>
-          <div class="education-card" data-aos>
-            <span class="education-date">2021 - 2022</span>
-            <h4>Ingeniería de Software</h4>
-            <p>UNINPAHU</p>
-          </div>
-          <div class="education-card" data-aos>
-            <span class="education-date">2018 - 2021</span>
-            <h4>Tecnología en Desarrollo de Software</h4>
-            <p>Universitaria Agustiniana</p>
-          </div>
-          <div class="education-card" data-aos>
-            <span class="education-date">2025 - 2027</span>
-            <h4>Inglés General (A1 - C1)</h4>
-            <p>Smart Academia de Idiomas</p>
-          </div>
-        </div>
-        <div class="education-column">
-          <h3 class="education-subtitle"><i class="fas fa-certificate"></i> Certificaciones</h3>
-          <div class="education-card" data-aos>
-            <span class="cert-badge"><i class="fab fa-node-js"></i></span>
-            <h4>Socket.IO Node.js - Websockets Chat en Vivo</h4>
-          </div>
-          <div class="education-card" data-aos>
-            <span class="cert-badge"><i class="fab fa-java"></i></span>
-            <h4>Universidad Java - Cero a Experto (+150 hrs)</h4>
-          </div>
-          <div class="education-card" data-aos>
-            <span class="cert-badge"><i class="fab fa-git-alt"></i></span>
-            <h4>Git + GitHub Desde Cero para Iniciantes</h4>
-          </div>
-          <div class="education-card" data-aos>
-            <span class="cert-badge"><i class="fab fa-js"></i></span>
-            <h4>TypeScript</h4>
-          </div>
-          <div class="education-card" data-aos>
-            <span class="cert-badge"><i class="fas fa-tasks"></i></span>
-            <h4>Introducción a SCRUM</h4>
-          </div>
+          <!-- BANCO DE OCCIDENTE -->
+          <article class="exp-card spotlight-card reveal" data-tech="java typescript aws terraform angular">
+            <div class="exp-top">
+              <div class="exp-brand-row">
+                <span class="company-badge badge-bdo mono">BO</span>
+                <div>
+                  <h3>Banco de Occidente</h3>
+                  <p class="exp-role" data-i18n="exp.bdoSubtitle">4 años 1 mes · 2 promociones internas · Bogotá, Colombia</p>
+                </div>
+              </div>
+              <div class="exp-date mono">
+                <span>Oct 2021 — Oct 2025</span>
+              </div>
+            </div>
+
+            <div class="roles-ladder">
+              <div class="ladder-item" data-tech="java typescript aws terraform">
+                <div class="ladder-head">
+                  <h4 data-i18n="exp.bdo1Title">Desarrollador Backend</h4>
+                  <span class="mono" data-i18n="exp.bdo1Date">Oct 2022 — Oct 2025 · 3 años 1 mes</span>
+                </div>
+                <p data-i18n="exp.bdo1Desc">
+                  Diseño e implementación de servicios backend escalables en Java (Gradle) y TypeScript aplicando Clean Architecture y patrones de diseño. Arquitectura serverless en AWS (Lambda, API Gateway, Step Functions, S3, DynamoDB, IAM, Parameter Store), IaC con Terraform y Serverless Framework, pruebas con JUnit/Jasmine y CI/CD en Jenkins bajo SCRUM.
+                </p>
+              </div>
+
+              <div class="ladder-item" data-tech="java typescript aws terraform">
+                <div class="ladder-head">
+                  <h4 data-i18n="exp.bdo2Title">Desarrollador Supernumerario · Tarjetas de Crédito</h4>
+                  <span class="mono" data-i18n="exp.bdo2Date">Feb 2022 — Oct 2022 · 9 meses</span>
+                </div>
+                <p data-i18n="exp.bdo2Desc">
+                  Apoyo directo al equipo de Tarjetas de Crédito en desarrollo y mantenimiento backend serverless con AWS Lambda, API Gateway e IAM. Infraestructura automatizada con Terraform y Serverless Framework, Java/TypeScript, JUnit/Jasmine y pipelines en Jenkins y CircleCI.
+                </p>
+              </div>
+
+              <div class="ladder-item" data-tech="typescript aws terraform angular">
+                <div class="ladder-head">
+                  <h4 data-i18n="exp.bdo3Title">Desarrollador Semillero</h4>
+                  <span class="mono" data-i18n="exp.bdo3Date">Oct 2021 — Feb 2022 · 5 meses</span>
+                </div>
+                <p data-i18n="exp.bdo3Desc">
+                  Implementación de soluciones serverless en AWS (Lambda, API Gateway, IAM), entornos reproducibles con Terraform, interfaces responsivas en Angular con TypeScript y entrega continua con Jenkins en equipos ágiles SCRUM.
+                </p>
+              </div>
+            </div>
+
+            <div class="tag-row mono">
+              <span data-tag="java">Java & Gradle</span>
+              <span data-tag="typescript">TypeScript</span>
+              <span data-tag="aws">AWS Serverless</span>
+              <span data-tag="aws">Step Functions</span>
+              <span data-tag="aws">DynamoDB & S3</span>
+              <span data-tag="terraform">Terraform</span>
+              <span>Serverless Framework</span>
+              <span>Jenkins & CircleCI</span>
+              <span>JUnit & Jasmine</span>
+              <span>Angular</span>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CONTACT -->
-  <section class="section section-alt" id="contact">
-    <div class="container">
-      <h2 class="section-title">Contacto</h2>
-      <p class="contact-subtitle">¿Tienes un proyecto en mente? ¡Hablemos!</p>
-      <div class="contact-grid">
-        <form class="contact-form" id="contactForm">
-          <div class="form-group">
-            <input type="text" id="name" placeholder="Tu nombre" required>
+    <!-- STACK & GITHUB WORK -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow mono" data-i18n="stack.eyebrow">STACK TECNOLÓGICO</span>
+            <h2 class="section-title" data-i18n="stack.title">Herramientas con las que construyo día a día</h2>
           </div>
-          <div class="form-group">
-            <input type="email" id="email" placeholder="Tu email" required>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card spotlight-card reveal">
+            <div class="stack-card-head">
+              <span class="stack-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </span>
+              <h3 data-i18n="stack.c1">Backend & Datos</h3>
+            </div>
+            <div class="stack-pills mono">
+              <span class="is-core">Java</span>
+              <span class="is-core">TypeScript</span>
+              <span>JavaScript</span>
+              <span>Gradle</span>
+              <span>Node.js</span>
+              <span>SQL</span>
+              <span>NoSQL / DynamoDB</span>
+            </div>
           </div>
-          <div class="form-group">
-            <textarea id="message" rows="5" placeholder="Tu mensaje" required></textarea>
+
+          <div class="stack-card spotlight-card reveal">
+            <div class="stack-card-head">
+              <span class="stack-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path></svg>
+              </span>
+              <h3 data-i18n="stack.c2">Cloud, AWS & Infra</h3>
+            </div>
+            <div class="stack-pills mono">
+              <span class="is-core">AWS Lambda</span>
+              <span class="is-core">Docker</span>
+              <span>API Gateway</span>
+              <span>Step Functions</span>
+              <span>S3 & IAM</span>
+              <span>Parameter Store</span>
+              <span class="is-core">Terraform</span>
+              <span>Serverless</span>
+            </div>
           </div>
-          <button type="submit" class="btn btn-primary btn-full">
-            Enviar mensaje <i class="fas fa-paper-plane"></i>
-          </button>
-        </form>
-        <div class="contact-info">
-          <div class="contact-item">
-            <i class="fas fa-envelope"></i>
+
+          <div class="stack-card spotlight-card reveal">
+            <div class="stack-card-head">
+              <span class="stack-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path><path d="m9 12 2 2 4-4"></path></svg>
+              </span>
+              <h3 data-i18n="stack.c3">Arquitectura, Calidad & CI/CD</h3>
+            </div>
+            <div class="stack-pills mono">
+              <span class="is-core">Clean Architecture</span>
+              <span>Observability</span>
+              <span>Load Balancing</span>
+              <span>JUnit</span>
+              <span>Jasmine</span>
+              <span>Jenkins</span>
+              <span>CircleCI</span>
+              <span>Git & GitHub</span>
+              <span>SCRUM</span>
+            </div>
+          </div>
+
+          <div class="stack-card spotlight-card reveal">
+            <div class="stack-card-head">
+              <span class="stack-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="14" x="3" y="4" rx="2"></rect><path d="M8 20h8M12 18v2"></path></svg>
+              </span>
+              <h3 data-i18n="stack.c4">Frontend & Tiempo Real</h3>
+            </div>
+            <div class="stack-pills mono">
+              <span class="is-core">React.js</span>
+              <span>React Native</span>
+              <span>Angular</span>
+              <span>Socket.IO</span>
+              <span>WebSockets</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SELECTED OPEN SOURCE -->
+        <div class="repos-panel reveal">
+          <div class="repos-head">
             <div>
-              <h4>Email</h4>
-              <a href="mailto:fireswork06@gmail.com">fireswork06@gmail.com</a>
+              <span class="mono repos-kicker" data-i18n="repos.kicker">GITHUB · CÓDIGO PÚBLICO</span>
+              <h3 data-i18n="repos.title">Repositorios destacados</h3>
+            </div>
+            <a href="https://github.com/ExePtion31?tab=repositories" target="_blank" rel="noopener noreferrer" class="repos-all mono">
+              <span data-i18n="repos.all">Ver 36+ repositorios</span> ↗
+            </a>
+          </div>
+
+          <div class="repos-list">
+            <a href="https://github.com/ExePtion31/Websockets" target="_blank" rel="noopener noreferrer" class="repo-row">
+              <div class="repo-main">
+                <strong>Websockets</strong>
+                <p data-i18n="repos.r1">Comunicación bidireccional en tiempo real usando Socket.IO, Node.js y TypeScript.</p>
+              </div>
+              <span class="repo-meta mono">TypeScript · Socket.IO</span>
+              <span class="repo-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a href="https://github.com/ExePtion31/ProyectoFinal" target="_blank" rel="noopener noreferrer" class="repo-row">
+              <div class="repo-main">
+                <strong>ProyectoFinal</strong>
+                <p data-i18n="repos.r2">Aplicación modular en TypeScript construida bajo arquitectura limpia y buenas prácticas.</p>
+              </div>
+              <span class="repo-meta mono">TypeScript · Architecture</span>
+              <span class="repo-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a href="https://github.com/ExePtion31/exeption31.github.io" target="_blank" rel="noopener noreferrer" class="repo-row">
+              <div class="repo-main">
+                <strong>exeption31.github.io</strong>
+                <p data-i18n="repos.r3">Este portafolio con credencial interactiva 3D en HTML5, CSS y JavaScript puro sin dependencias pesadas.</p>
+              </div>
+              <span class="repo-meta mono">HTML · CSS · Vanilla JS</span>
+              <span class="repo-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow mono" data-i18n="edu.eyebrow">FORMACIÓN & CERTIFICACIONES</span>
+            <h2 class="section-title" data-i18n="edu.title">Ingeniería con respaldo en seguridad y gestión</h2>
+          </div>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-card spotlight-card reveal">
+            <h3 class="edu-card-title mono" data-i18n="edu.academic">FORMACIÓN ACADÉMICA</h3>
+            <ul class="edu-list">
+              <li>
+                <div class="edu-row-head">
+                  <strong data-i18n="edu.d1">Inglés General (A1 – C1)</strong>
+                  <span class="mono edu-date is-active" data-i18n="edu.d1Date">2025 — 2027 · En curso</span>
+                </div>
+                <p>Smart Academia de Idiomas</p>
+              </li>
+              <li>
+                <div class="edu-row-head">
+                  <strong data-i18n="edu.d2">Especialista en Gestión de Proyectos IT</strong>
+                  <span class="mono edu-date" data-i18n="edu.d2Date">Ago — Nov 2023</span>
+                </div>
+                <p>Fundación Universitaria UNINPAHU</p>
+              </li>
+              <li>
+                <div class="edu-row-head">
+                  <strong data-i18n="edu.d3">Especialista en Seguridad Informática</strong>
+                  <span class="mono edu-date">2022 — 2023</span>
+                </div>
+                <p>Fundación Universitaria UNINPAHU</p>
+              </li>
+              <li>
+                <div class="edu-row-head">
+                  <strong data-i18n="edu.d4">Ingeniería de Software</strong>
+                  <span class="mono edu-date">2021 — 2022</span>
+                </div>
+                <p>Fundación Universitaria UNINPAHU</p>
+              </li>
+              <li>
+                <div class="edu-row-head">
+                  <strong data-i18n="edu.d5">Tecnología en Desarrollo de Software</strong>
+                  <span class="mono edu-date">2018 — 2021</span>
+                </div>
+                <p>Universitaria Agustiniana</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="edu-card spotlight-card reveal">
+            <h3 class="edu-card-title mono" data-i18n="edu.certs">CERTIFICACIONES</h3>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-pill mono">JAVA</span>
+                <div>
+                  <strong data-i18n="edu.c1">Universidad Java — Cero a Experto (+150 hrs)</strong>
+                  <p data-i18n="edu.c1Sub">Ecosistema Java, POO y fundamentos sólidos de backend.</p>
+                </div>
+              </li>
+              <li>
+                <span class="cert-pill mono">TS</span>
+                <div>
+                  <strong>TypeScript</strong>
+                  <p data-i18n="edu.c2Sub">Tipado estático para servicios y aplicaciones escalables.</p>
+                </div>
+              </li>
+              <li>
+                <span class="cert-pill mono">WS</span>
+                <div>
+                  <strong data-i18n="edu.c3">Socket.IO & Node.js — WebSockets en Vivo</strong>
+                  <p data-i18n="edu.c3Sub">Comunicación en tiempo real y arquitecturas orientadas a eventos.</p>
+                </div>
+              </li>
+              <li>
+                <span class="cert-pill mono">GIT</span>
+                <div>
+                  <strong>Git + GitHub</strong>
+                  <p data-i18n="edu.c4Sub">Flujos colaborativos y control de versiones profesional.</p>
+                </div>
+              </li>
+              <li>
+                <span class="cert-pill mono">SCRUM</span>
+                <div>
+                  <strong data-i18n="edu.c5">Introducción a SCRUM</strong>
+                  <p data-i18n="edu.c5Sub">Metodologías ágiles y entrega iterativa de valor.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box spotlight-card reveal">
+          <div class="contact-content">
+            <span class="section-eyebrow mono" data-i18n="contact.eyebrow">CONTACTO</span>
+            <h2 class="contact-title" data-i18n="contact.title">¿Tienes un reto técnico o quieres conectar?</h2>
+            <p class="contact-desc" data-i18n="contact.desc">
+              Siempre abierto a conversar con equipos de ingeniería, reclutadores tech y colegas que disfruten construir software bien hecho.
+            </p>
+            <div class="contact-actions">
+              <a href="mailto:giovancito113@gmail.com?subject=Hola%20Giovanni%20%E2%80%94%20Contacto%20desde%20portafolio" class="btn btn-primary">
+                <span data-i18n="contact.cta">Enviar correo</span> ↗
+              </a>
+              <button type="button" class="btn btn-secondary copy-email-btn" data-copy="giovancito113@gmail.com">
+                <span>giovancito113@gmail.com</span>
+              </button>
+              <button type="button" class="btn btn-ghost" id="contactPrintBtn" data-i18n="actions.exportCv">
+                Descargar CV (PDF)
+              </button>
             </div>
           </div>
-          <div class="contact-item">
-            <i class="fas fa-map-marker-alt"></i>
-            <div>
-              <h4>Ubicación</h4>
-              <p>Bogotá, Colombia</p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <i class="fab fa-github"></i>
-            <div>
-              <h4>GitHub</h4>
-              <a href="https://github.com/ExePtion31" target="_blank">github.com/ExePtion31</a>
-            </div>
-          </div>
-          <div class="contact-item">
-            <i class="fab fa-linkedin-in"></i>
-            <div>
-              <h4>LinkedIn</h4>
-              <a href="https://www.linkedin.com/in/giovannibv/" target="_blank">linkedin.com/in/giovannibv</a>
+
+          <div class="contact-meta mono">
+            <a href="https://www.linkedin.com/in/giovannibv/" target="_blank" rel="noopener noreferrer">
+              <span>LinkedIn</span>
+              <strong>/in/giovannibv ↗</strong>
+            </a>
+            <a href="https://github.com/ExePtion31" target="_blank" rel="noopener noreferrer">
+              <span>GitHub</span>
+              <strong>@ExePtion31 ↗</strong>
+            </a>
+            <a href="tel:+573115132734">
+              <span data-i18n="contact.phone">Teléfono</span>
+              <strong>+57 311 513 2734</strong>
+            </a>
+            <div class="meta-static">
+              <span data-i18n="contact.location">Ubicación</span>
+              <strong>Bogotá D.C., CO (UTC-5)</strong>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- FOOTER -->
   <footer class="footer">
-    <div class="container">
-      <p>&copy; 2026 Giovanni Baquero Vargas. Hecho con <i class="fas fa-heart"></i> y mucho café.</p>
+    <div class="container footer-inner mono">
+      <span>© 2026 Giovanni Baquero Vargas</span>
+      <span data-i18n="footer.right">Bogotá, Colombia · exeption31.github.io</span>
     </div>
   </footer>
+
+  <!-- TOAST -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
 </body>
